@@ -1,9 +1,12 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 
 const PrevButton = () => {
   // logic
-  const hadlePrev = () => {
+  const history = useNavigate();
+  const handlePrev = () => {
     console.log("이전 페이지로 이동");
+    history(-1);
   };
 
   // view
@@ -11,7 +14,7 @@ const PrevButton = () => {
     <button
       type="button"
       className="text-none absolute top-6 left-4 px-4 py-2"
-      onClick={hadlePrev}
+      onClick={handlePrev}
     >
       <img src="./images/arrow-prev.svg" alt="뒤로가기" className="block" />
       뒤로가기
