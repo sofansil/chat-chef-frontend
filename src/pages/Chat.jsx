@@ -53,8 +53,13 @@ const Chat = ({ ingredientList }) => {
 
     const userMessage = { role: "user", content: value.trim() };
 
+    //  유저 메시지 추가 UI 업데이트
+    setMessages((prev) => [...prev, userMessage]);
+
     // /message API 호출 (사용자 메시지 전송)
     sendMessage(userMessage);
+
+    setValue(""); // 메시지 전송 후 입력창 초기화
   };
 
   const sendInfo = async (data) => {
