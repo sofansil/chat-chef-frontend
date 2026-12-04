@@ -12,7 +12,7 @@ const Info = ({ setIngredientList: setParentIngredientList }) => {
 
   // TODO: set함수 추가하기
   const [ingredientList, setIngredientList] = useState([]); // 사용자가 입력할 재료 목록
-  setParentIngredientList(ingredientList);
+  // setParentIngredientList(ingredientList);
 
   const addIngredient = () => {
     console.log("재료 추가하기");
@@ -39,7 +39,7 @@ const Info = ({ setIngredientList: setParentIngredientList }) => {
   };
 
   const handleChange = (updatedItem) => {
-    console.log("🚀 ~ handleChange ~ updatedItem:", updatedItem);
+    // console.log("🚀 ~ handleChange ~ updatedItem:", updatedItem);
     const changeList = ingredientList.map((item) =>
       item.id === updatedItem.id ? updatedItem : item,
     );

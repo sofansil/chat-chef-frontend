@@ -8,7 +8,7 @@ const InfoInput = ({ content, onRemove, onChange }) => {
   const [value, setValue] = useState("");
 
   const handleChange = (event) => {
-    console.log("🚀 ~ handleChange ~ event:", event);
+    // console.log("🚀 ~ handleChange ~ event:", event);
     const { value } = event.target;
     setValue(value);
     // 부모에게 값 넘기기
